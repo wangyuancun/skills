@@ -10,6 +10,7 @@
 | **[novel-analyzer](./novel-analyzer/)** | 📚 热门小说分析师。分析网文趋势并提供创作灵感。 | ✅ 已发布 |
 | **[wechat-draft-porter](./wechat-draft-porter/)** | 📤 公众号草稿搬运工。只写草稿不发布；实现在 [mcp 仓库](https://github.com/wangyuancun/mcp) 的 `wechat-mp/` 子目录，本目录只放技能定义。 | ✅ 已发布 |
 | **[fontworks](./fontworks/)** | 🖋 字体工坊。用一句话、手写照片或参考图生成可安装的字体家族；内置 3000 常用汉字的 OFL 子集，全程离线。 | ✅ 已发布 |
+| **[source-code-article](./source-code-article/)** | ✍️ 源码解读文章写作规范。先讲灾难再讲机制、代码只做印证、图先于文字，附交付前自检清单。 | ✅ 已发布 |
 
 ## 🚀 如何使用
 
@@ -27,6 +28,9 @@ npx skills add wangyuancun/skills/wechat-draft-porter
 
 # 安装 fontworks (字体工坊)
 npx skills add wangyuancun/skills/fontworks
+
+# 安装 source-code-article (源码解读文章写作)
+npx skills add wangyuancun/skills/source-code-article
 ```
 
 部分技能自带可执行代码（如 `wechat-draft-porter` 依赖 mcp 合集仓库里的服务），安装后需按该技能 README 的指引把服务本体拉下来并配置凭证。例如：
