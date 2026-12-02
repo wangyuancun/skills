@@ -1,12 +1,16 @@
 ---
 name: source-code-article
-description: Write and revise source-code walkthrough articles that explain why a mechanism exists before showing code. Use when the user asks to write, outline, fix or polish an article about reading framework source, agent internals, or a code-level deep dive. Do not use for API docs, tutorials, or release notes.
+display_name: 源码解读写作
+display_name_en: Source Code Article
+description: Write and revise source-code walkthrough articles that explain why a mechanism exists before showing code.
+description_zh: 写和改「源码解读」类技术文章。先讲不这么做会出什么灾难，再给机制；代码只做印证；图先于文字并画清失败分支；交付前过九条自检。适用于框架源码拆解、Agent 内部机制、代码级深度文章，不适用于 API 文档、教程和版本日志。
+description_en: Write and revise source-code walkthrough articles. Explain the failure before the mechanism, use code as evidence rather than as the entry point, put diagrams before prose with failure branches drawn, and pass nine checks before publishing. Use for framework internals, agent mechanisms, and code-level deep dives. Do not use for API docs, tutorials, or release notes.
 version: 0.1.0
+author: wangyuancun
 tags:
   - 写作
   - 技术文章
   - 源码解读
-author: wangyuancun
 license: MIT
 ---
 
