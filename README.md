@@ -36,6 +36,9 @@ npx skills add wangyuancun/skills/source-code-article
 
 # 安装 product-entry-form (入口单)
 npx skills add wangyuancun/skills/product-entry-form
+
+# 安装 video-frame-review (视频分镜接触表)
+npx skills add wangyuancun/skills/video-frame-review
 ```
 
 部分技能自带可执行代码（如 `wechat-draft-porter` 依赖 mcp 合集仓库里的服务），安装后需按该技能 README 的指引把服务本体拉下来并配置凭证。例如：
