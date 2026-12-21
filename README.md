@@ -13,6 +13,7 @@
 | **[source-code-article](./source-code-article/)** | ✍️ 源码解读文章写作规范。先讲灾难再讲机制、代码只做印证、图先于文字，附交付前自检清单。 | ✅ 已发布 |
 | **[product-entry-form](./product-entry-form/)** | 📝 入口单。做新产品或内容前先填六行：谁用、搜什么词、在哪看到、第一步、卡在哪、第一周看什么数。 | ✅ 已发布 |
 | **[video-frame-review](./video-frame-review/)** | 🎬 视频分镜接触表。每镜 12 格、格号跨全片连续，用户按格号指认问题帧，改完重新对齐。 | ✅ 已发布 |
+| **[ink-motion-pipeline](./ink-motion-pipeline/)** | 🖌 水墨动画工程管线。媒介层逐笔重画 + 各向异性洇染、帧库人物、网格 morph 动作轨、三层雨与程序化雨声；附根因复盘与验收口径。 | ✅ 已发布 |
 
 ## 🚀 如何使用
 
@@ -39,6 +40,9 @@ npx skills add wangyuancun/skills/product-entry-form
 
 # 安装 video-frame-review (视频分镜接触表)
 npx skills add wangyuancun/skills/video-frame-review
+
+# 安装 ink-motion-pipeline (水墨动画工程管线)
+npx skills add wangyuancun/skills/ink-motion-pipeline
 ```
 
 部分技能自带可执行代码（如 `wechat-draft-porter` 依赖 mcp 合集仓库里的服务），安装后需按该技能 README 的指引把服务本体拉下来并配置凭证。例如：
