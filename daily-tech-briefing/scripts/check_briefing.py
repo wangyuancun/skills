@@ -11,7 +11,8 @@ from pathlib import Path
 
 BRIEFING_DIR = Path(os.environ.get("BRIEFING_DIR", "~/Documents/每日简报")).expanduser()
 MIN_BYTES = 12 * 1024
-SECTION_PREFIXES = ["第一条线", "第二条线", "第三条线", "第四条线", "第五条线"]
+# 2026-12-23 起暂停第四、第五条线（视频制作、游戏开发），只校验前三条线；恢复时把这两项加回。
+SECTION_PREFIXES = ["第一条线", "第二条线", "第三条线"]
 SUMMARY_HEADING = "今日总结"
 PLACEHOLDERS = ["待补", "TODO", "TBD", "<!--", "{{"]
 PRODUCT_FIELDS = ["可复用", "获客", "产品形态"]
@@ -70,8 +71,8 @@ def main() -> int:
     sections = split_sections(raw)
 
     # 2026-12-07 起新增视频、游戏两条线；此前的归档仍按三条线校验。
-    is_five_line_format = path.stem >= "2026-12-07"
-    required_prefixes = SECTION_PREFIXES if is_five_line_format else SECTION_PREFIXES[:3]
+    # 2026-12-07 ~ 12-22 的归档是五条线格式，前三节的校验口径与现在一致，无需分支。
+    required_prefixes = SECTION_PREFIXES
 
     for prefix in required_prefixes:
         found = find_section(sections, prefix)

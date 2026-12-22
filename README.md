@@ -14,7 +14,7 @@
 | **[product-entry-form](./product-entry-form/)** | 📝 入口单。做新产品或内容前先填六行：谁用、搜什么词、在哪看到、第一步、卡在哪、第一周看什么数。 | ✅ 已发布 |
 | **[video-frame-review](./video-frame-review/)** | 🎬 视频分镜接触表。每镜 12 格、格号跨全片连续，用户按格号指认问题帧，改完重新对齐。 | ✅ 已发布 |
 | **[ink-motion-pipeline](./ink-motion-pipeline/)** | 🖌 水墨动画工程管线。媒介层逐笔重画 + 各向异性洇染、帧库人物、网格 morph 动作轨、三层雨与程序化雨声；附根因复盘与验收口径。 | ✅ 已发布 |
-| **[daily-tech-briefing](./daily-tech-briefing/)** | 📰 每日技术简报。五条线各 3 条 + 两个总结，自动去重、归档、自检，并把最值得记的产品构思写进构思库。 | ✅ 已发布 |
+| **[daily-tech-briefing](./daily-tech-briefing/)** | 📰 每日技术简报。三条线各 3 条 + 两个总结，自动去重、归档、自检，并把最值得记的产品构思写进构思库（视频、游戏两条线暂停中）。 | ✅ 已发布 |
 | **[honor-watchface-submit](./honor-watchface-submit/)** | ⌚ 荣耀表盘上架。hnt 包体结构、版本号必须递增、版权证明的分层源文件与格式白名单、预览图三项规范值、上传报错对照与「升级中」状态；附一条命令体检脚本。 | ✅ 已发布 |
 
 ## 🚀 如何使用
