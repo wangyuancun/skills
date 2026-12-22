@@ -15,6 +15,7 @@
 | **[video-frame-review](./video-frame-review/)** | 🎬 视频分镜接触表。每镜 12 格、格号跨全片连续，用户按格号指认问题帧，改完重新对齐。 | ✅ 已发布 |
 | **[ink-motion-pipeline](./ink-motion-pipeline/)** | 🖌 水墨动画工程管线。媒介层逐笔重画 + 各向异性洇染、帧库人物、网格 morph 动作轨、三层雨与程序化雨声；附根因复盘与验收口径。 | ✅ 已发布 |
 | **[daily-tech-briefing](./daily-tech-briefing/)** | 📰 每日技术简报。五条线各 3 条 + 两个总结，自动去重、归档、自检，并把最值得记的产品构思写进构思库。 | ✅ 已发布 |
+| **[honor-watchface-submit](./honor-watchface-submit/)** | ⌚ 荣耀表盘上架。hnt 包体结构、版本号必须递增、版权证明的分层源文件与格式白名单、预览图三项规范值、上传报错对照与「升级中」状态；附一条命令体检脚本。 | ✅ 已发布 |
 
 ## 🚀 如何使用
 
@@ -47,6 +48,9 @@ npx skills add wangyuancun/skills/ink-motion-pipeline
 
 # 安装 daily-tech-briefing (每日技术简报)
 npx skills add wangyuancun/skills/daily-tech-briefing
+
+# 安装 honor-watchface-submit (荣耀表盘上架)
+npx skills add wangyuancun/skills/honor-watchface-submit
 ```
 
 部分技能自带可执行代码（如 `wechat-draft-porter` 依赖 mcp 合集仓库里的服务），安装后需按该技能 README 的指引把服务本体拉下来并配置凭证。例如：
