@@ -14,6 +14,7 @@
 | **[product-entry-form](./product-entry-form/)** | 📝 入口单。做新产品或内容前先填六行：谁用、搜什么词、在哪看到、第一步、卡在哪、第一周看什么数。 | ✅ 已发布 |
 | **[video-frame-review](./video-frame-review/)** | 🎬 视频分镜接触表。每镜 12 格、格号跨全片连续，用户按格号指认问题帧，改完重新对齐。 | ✅ 已发布 |
 | **[ink-motion-pipeline](./ink-motion-pipeline/)** | 🖌 水墨动画工程管线。媒介层逐笔重画 + 各向异性洇染、帧库人物、网格 morph 动作轨、三层雨与程序化雨声；附根因复盘与验收口径。 | ✅ 已发布 |
+| **[daily-tech-briefing](./daily-tech-briefing/)** | 📰 每日技术简报。五条线各 3 条 + 两个总结，自动去重、归档、自检，并把最值得记的产品构思写进构思库。 | ✅ 已发布 |
 
 ## 🚀 如何使用
 
@@ -21,10 +22,10 @@
 
 ```bash
 # 安装 wechat-illustrator (公众号配图)
-npx skills add Christian-wyc/skills/wechat-illustrator
+npx skills add wangyuancun/skills/wechat-illustrator
 
 # 安装 novel-analyzer (小说分析)
-npx skills add Christian-wyc/skills/novel-analyzer
+npx skills add wangyuancun/skills/novel-analyzer
 
 # 安装 wechat-draft-porter (公众号草稿搬运工)
 npx skills add wangyuancun/skills/wechat-draft-porter
@@ -43,6 +44,9 @@ npx skills add wangyuancun/skills/video-frame-review
 
 # 安装 ink-motion-pipeline (水墨动画工程管线)
 npx skills add wangyuancun/skills/ink-motion-pipeline
+
+# 安装 daily-tech-briefing (每日技术简报)
+npx skills add wangyuancun/skills/daily-tech-briefing
 ```
 
 部分技能自带可执行代码（如 `wechat-draft-porter` 依赖 mcp 合集仓库里的服务），安装后需按该技能 README 的指引把服务本体拉下来并配置凭证。例如：
